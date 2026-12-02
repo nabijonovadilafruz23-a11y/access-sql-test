@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap');
+:root{--green:#315b49;--green2:#527963;--pale:#eaf1e9;--ink:#28362f;--muted:#89948d;--line:#edf0ec}
+*{box-sizing:border-box}
+body{margin:0;background:#f8faf7;color:var(--ink);font-family:'Nunito Sans',Arial,sans-serif;min-height:100vh}
+.ambient{display:none}
+.topbar{height:58px;max-width:620px;margin:auto;padding:0 18px;display:flex;align-items:center;justify-content:space-between;background:#fff;border-bottom:1px solid #f1f3f0}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--green);font-size:16px;font-weight:800}
+.brand-mark{width:29px;height:29px;border-radius:9px;background:#dfece1;color:var(--green);display:grid;place-items:center;font-weight:800}
+.brand-light{color:var(--green)}
+.top-tag{font-size:10px;color:#728078;background:#f4f7f3;padding:7px 10px;border-radius:20px}
+.live-dot{display:inline-block;width:6px;height:6px;background:#6c9c79;border-radius:50%;margin-right:5px}
+.shell{max-width:620px;margin:0 auto;padding:23px 17px 20px}
+.hero{text-align:left;margin:5px 0 18px;padding:0 2px}
+.eyebrow{font-size:9px;font-weight:800;letter-spacing:1.2px;color:#799080;display:flex;align-items:center;gap:7px}
+.eyebrow-line{width:15px;height:2px;background:#91ad98;border-radius:3px}
+.hero h1{font-size:27px;line-height:1.18;letter-spacing:-.7px;font-weight:800;margin:10px 0 8px;color:#2d3c33}
+.hero h1 span{color:#668b70}
+.hero-copy{color:#89948d;font-size:12px;line-height:1.6;max-width:420px;margin:0}
+.hero-meta{display:flex;align-items:center;gap:12px;color:#89948d;font-size:10px;margin-top:14px}
+.hero-meta b{color:#496653}.hero-meta i{height:3px;width:3px;background:#c4cec5;border-radius:50%}
+.quiz-card{background:#fff;border:1px solid #edf1eb;border-radius:15px;padding:19px;box-shadow:0 4px 18px #354b3b08}
+.card-top,.quiz-heading{display:flex;justify-content:space-between;align-items:center}
+.card-top h2,.quiz-heading h2{font-size:17px;font-weight:800;margin:5px 0 0;color:#33473a}
+.mini-label{font-size:9px;letter-spacing:1.1px;color:#8aa18e;font-weight:800}
+.card-icon{width:34px;height:34px;border-radius:11px;background:#edf4ed;color:#5f8568;display:grid;place-items:center;font-size:18px}
+.card-desc{font-size:11px;color:#89948d;line-height:1.65;margin:9px 0 16px}
+.feature-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:15px 0}
+.feature{display:flex;align-items:center;gap:8px;background:#f7faf6;padding:10px;border-radius:10px}
+.feature-icon{width:25px;height:25px;display:grid;place-items:center;border-radius:8px;font-weight:800;font-size:12px}
+.purple{background:#e8f1e8;color:#5b8064}.peach{background:#f5eee4;color:#a58a61}
+.feature b,.feature small{display:block}.feature b{font-size:10px;color:#53665a}.feature small{font-size:8px;color:#9aa49d;margin-top:2px}
+.primary-btn{border:0;background:#527963;color:#fff;border-radius:9px;padding:12px 15px;font:700 12px 'Nunito Sans';cursor:pointer;transition:.18s;display:flex;justify-content:center;align-items:center;gap:15px}
+.primary-btn:hover{background:#41684f}.primary-btn span{font-size:16px}
+.quiz-card>.primary-btn{width:100%}
+.privacy-note{text-align:center;color:#a3aca5;font-size:9px;margin:9px 0 0}
+.hidden{display:none!important}
+.question-count{font-size:11px;color:#a0aaa2}.question-count strong{font-size:22px;color:#527963}
+.progress-track{height:5px;background:#edf2ec;border-radius:8px;margin:17px 0 12px;overflow:hidden}
+.progress-fill{height:100%;width:6.66%;background:#6e9878;border-radius:8px;transition:width .25s}
+.question-meta{display:flex;justify-content:space-between;color:#9aa69c;font-size:8px;font-weight:800;letter-spacing:.8px}
+.question-title{font-size:17px;line-height:1.45;font-weight:800;margin:17px 0;color:#35463a}
+.answers{display:grid;gap:8px}
+.answer{width:100%;text-align:left;border:1px solid #edf0ec;background:#fff;padding:11px 12px;border-radius:9px;display:flex;align-items:center;gap:10px;color:#59675e;font:600 11px 'Nunito Sans';cursor:pointer;transition:.15s}
+.answer:hover{border-color:#b6cbb9;background:#f8fbf7}
+.answer .letter{width:24px;height:24px;border:1px solid #e6ebe5;border-radius:7px;display:grid;place-items:center;font-size:10px;font-weight:800;color:#8b998e;flex:none}
+.answer.selected{border-color:#71977a;background:#eff6ef;color:#3d6248}
+.answer.selected .letter{background:#527963;border-color:#527963;color:#fff}
+.quiz-footer{display:flex;justify-content:space-between;align-items:center;margin-top:19px}
+.text-btn{border:0;background:none;color:#77877b;font:700 11px 'Nunito Sans';padding:10px 0;cursor:pointer}
+.text-btn:disabled{opacity:.3;cursor:not-allowed}.next-btn{min-width:125px;padding:11px 13px}
+.result-card{text-align:center}
+.result-symbol{width:45px;height:45px;border-radius:14px;background:#eaf2e9;color:#5b8064;display:grid;place-items:center;font-size:22px;margin:0 auto 13px}
+.result-card h2{font-size:23px;margin:7px 0;color:#33473a}
+.result-card .card-desc{margin:6px auto 15px;max-width:400px}
+.score-circle{width:125px;height:125px;border-radius:50%;margin:17px auto;background:conic-gradient(#527963 0deg,#edf2ec 0deg);display:grid;place-items:center;position:relative}
+.score-circle:before{content:"";position:absolute;inset:8px;border-radius:50%;background:white}
+.score-circle div{position:relative;display:flex;flex-direction:column}
+.score-circle strong{font-size:27px;font-weight:800;color:#527963}.score-circle small{font-size:9px;color:#929e94}
+.result-stats{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:10px;padding:12px 4px;margin:16px 0}
+.result-stats div+div{border-left:1px solid var(--line)}
+.result-stats strong,.result-stats span{display:block}.result-stats strong{font-size:18px}.result-stats span{font-size:9px;color:#929e94;margin-top:3px}
+.review{text-align:left;margin:17px 0}.review h3{font-size:13px}.review-item{border-bottom:1px solid var(--line);padding:9px 0;font-size:10px;line-height:1.55;color:#7b887e}
+.review-item b{color:#3b4b3f}.review-item .good{color:#4e8b60}.review-item .bad{color:#c77870}
+footer{text-align:center;color:#a4ada5;font-size:9px;padding:22px 0 4px}footer b{color:#718575}
+@media(max-width:480px){.topbar{height:54px}.shell{padding:18px 13px}.hero h1{font-size:25px}.hero-meta{gap:9px}.quiz-card{padding:16px;border-radius:13px}.feature-row{gap:6px}.feature{padding:8px}.feature b{font-size:9px}.feature small{font-size:7px}.question-title{font-size:16px}.answer{font-size:10px;padding:10px}.result-stats strong{font-size:17px}}

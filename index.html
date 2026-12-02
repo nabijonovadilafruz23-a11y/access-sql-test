@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#527963">
+<title>Bilim sinovi — Access va SQL</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<header class="topbar">
+<a class="brand" href="#"><span class="brand-mark">B</span><span>Bilim sinovi</span></a>
+<div class="top-tag"><span class="live-dot"></span> Bilimni tekshirish</div>
+</header>
+<main class="shell">
+<section class="hero">
+<div class="eyebrow"><span class="eyebrow-line"></span> BILIMINGIZNI TEKSHIRING</div>
+<h1>Bilimingizni<br><span>sinab ko‘ring.</span></h1>
+<p class="hero-copy">Ma’lumotlar bazasi, Microsoft Access va SQL bo‘yicha qisqa test.</p>
+<div class="hero-meta"><span><b>15</b> ta savol</span><i></i><span><b>4</b> ta variant</span><i></i><span><b>10–15</b> daqiqa</span></div>
+</section>
+<section class="quiz-card" id="start-card">
+<div class="card-top"><div><span class="mini-label">BUGUNGI TEST</span><h2>Access va SQL asoslari</h2></div><div class="card-icon">✦</div></div>
+<p class="card-desc">Savollarga javob bering va natijangizni darhol bilib oling.</p>
+<div class="feature-row">
+<div class="feature"><span class="feature-icon purple">✓</span><div><b>Natijangiz</b><small>To‘g‘ri javoblar hisoblanadi</small></div></div>
+<div class="feature"><span class="feature-icon peach">⌁</span><div><b>Qulay foydalanish</b><small>Barcha qurilmalarda</small></div></div>
+</div>
+<button class="primary-btn" id="start-btn">Testni boshlash <span>→</span></button>
+<p class="privacy-note">Testni boshlash uchun tugmani bosing</p>
+</section>
+<section class="quiz-card quiz-area hidden" id="quiz-card">
+<div class="quiz-heading"><div><span class="mini-label">TEST JARAYONI</span><h2>Savollar</h2></div><div class="question-count"><strong id="current-number">01</strong><span> / 15</span></div></div>
+<div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+<div class="question-meta"><span>MA’LUMOTLAR BAZASI</span><span id="progress-text">1 / 15</span></div>
+<h3 class="question-title" id="question-text"></h3>
+<div class="answers" id="answers"></div>
+<div class="quiz-footer"><button class="text-btn" id="prev-btn" disabled>← Oldingi</button><button class="primary-btn next-btn" id="next-btn" disabled>Keyingi savol <span>→</span></button></div>
+</section>
+<section class="quiz-card result-card hidden" id="result-card">
+<div class="result-symbol">✦</div><span class="mini-label">TEST YAKUNLANDI</span>
+<h2 id="result-title">Ajoyib natija!</h2><p class="card-desc" id="result-message"></p>
+<div class="score-circle" id="score-circle"><div><strong id="score-percent">0%</strong><small>natija</small></div></div>
+<div class="result-stats"><div><strong id="correct-count">0</strong><span>To‘g‘ri</span></div><div><strong id="wrong-count">0</strong><span>Noto‘g‘ri</span></div><div><strong>15</strong><span>Jami savol</span></div></div>
+<div class="review" id="review"></div>
+<button class="primary-btn" id="restart-btn">Qayta ishlash <span>↻</span></button>
+</section>
+<footer>© 2026 <b>Bilim sinovi</b> · Bilim olish — kelajak sari qadam.</footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
